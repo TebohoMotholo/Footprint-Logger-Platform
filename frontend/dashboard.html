@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+```
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+```
+
+</head>
+<body>
+
+```
+<h1>📊 Carbon Dashboard</h1>
+
+<p id="userInfo"></p>
+<button onclick="logout()">Logout</button>
+
+<hr>
+
+<h2>Add Activity</h2>
+
+<input type="text" id="activity" placeholder="Activity">
+<input type="number" id="co2" placeholder="CO2 (kg)">
+
+<select id="category">
+    <option value="transport">Transport</option>
+    <option value="food">Food</option>
+    <option value="energy">Energy</option>
+</select>
+
+<button onclick="addActivity()">Add Activity</button>
+
+<hr>
+
+<h2>Total CO2: <span id="total">0</span> kg</h2>
+
+<h3 id="insight"></h3>
+
+<canvas id="chart"></canvas>
+
+<ul id="list"></ul>
+
+<script src="app.js"></script>
+```
+
+</body>
+</html>
